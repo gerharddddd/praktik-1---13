@@ -1,0 +1,42 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #f8f9fa;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.nav-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-tabs button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.nav-tabs button:hover,
+.nav-tabs button.active {
+  background-color: #0056b3;
+}
+
+.App-main {
+  padding: 20px;
+}
+
+.App-footer {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #e9ecef;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
